@@ -35,7 +35,7 @@
         <li><a href="#projects" class="nav__link">Projects</a></li>
         <li><a href="#contact" class="nav__link">Contact</a></li>
         <!-- Resume: put your PDF at assets/resume.pdf (or change the href) -->
-        <li><a href="assets/resume/RESUME-SAMPLE.pdf" class="btn btn--small" download>Resume</a></li>
+        <li><a href="assets/resume/My_RESUME.pdf" class="btn btn--small" download>Resume</a></li>
       </ul>
     </nav>
   </header>
@@ -65,7 +65,7 @@
 
         <!-- Featured artwork: replace the src with your own render (e.g. assets/images/hero-render.jpg) -->
         <figure class="hero__art reveal">
-          <img src="assets/images/Forest_scenery.jpg"
+          <img src="assets/images/1stmodel.png"
                alt="Placeholder for my featured 3D render"
                width="800" height="800">
         </figure>
@@ -92,7 +92,7 @@
       <h2 class="section__title reveal">Turning ideas into visual projects.</h2>
 
       <p class="reveal">I'm a BSIT Animation student with an interest in 3D modeling, animation, and digital content creation. I enjoy turning ideas into visual projects and exploring different ways to bring concepts to life through 3D art and design.</p>
-      <p class="reveal">I have experience working with various creative software, including Autodesk Maya, Blender, Substance 3D Painter, and DaVinci Resolve. Through my academic projects and personal work, I've developed skills in 3D modeling, texturing, environment creation, animation, and video editing.</p>
+      <p class="reveal">I have experience working with various creative software, including Autodesk Maya, Blender, Photoshop, After Effects, and Premiere Pro. Through my academic projects and personal work, I've developed skills in 3D modeling, texturing, environment creation, animation, and video editing.</p>
       <p class="reveal">I'm always interested in learning new techniques, improving my skills, and taking on creative challenges. I'm looking forward to gaining industry experience, working with other creative professionals, and growing as a 3D artist.</p>
     </div>
 
@@ -118,16 +118,6 @@
           <li>Hard Surface Modeling</li>
           <li>3D Asset Creation</li>
           <li>UV Mapping</li>
-        </ul>
-      </article>
-
-      <article class="skill-card reveal">
-        <h3>Texturing &amp; Materials</h3>
-        <ul>
-          <li>3D Texturing</li>
-          <li>Material Creation</li>
-          <li>Texture Painting</li>
-          <li>Basic Lighting and Rendering</li>
         </ul>
       </article>
 
@@ -180,8 +170,6 @@
       <button class="filter-btn" type="button" data-filter="modeling">3D Modeling</button>
       <button class="filter-btn" type="button" data-filter="environment">Environment</button>
       <button class="filter-btn" type="button" data-filter="animation">Animation</button>
-      <button class="filter-btn" type="button" data-filter="video">Video</button>
-      <button class="filter-btn" type="button" data-filter="motion">Motion Graphics</button>
       <button class="filter-btn" type="button" data-filter="other">Other</button>
     </div>
 
@@ -195,89 +183,61 @@
     <div class="projects__grid" id="projectsGrid">
 
       <article class="project-card reveal" data-category="modeling"
-               data-details="Placeholder: describe the concept, your process, and what you learned in this project.">
+               data-details="A 3D city model featuring different buildings and structures, created using 3D modeling techniques.">
         <div class="project-card__media">
           <img src="assets/images/Modeling.png" alt="Thumbnail placeholder for 3D Modeling project" width="640" height="400" loading="lazy">
         </div>
         <div class="project-card__body">
           <p class="project-card__category">3D Modeling</p>
           <h3 class="project-card__title">3D Modeling Project</h3>
-          <p class="project-card__desc">A 3D city model featuring different buildings and structures, created using 3D modeling techniques.</p>
+          <p class="project-card__desc">A 3D city model </p>
           <ul class="project-card__tools"><li>Autodesk Maya</li></ul>
           <button class="project-card__btn" type="button">View Details</button>
         </div>
       </article>
 
       <article class="project-card reveal" data-category="environment"
-               data-details="Placeholder: describe the environment, mood, and techniques you used.">
+               data-details="A foggy forest environment featuring a small cabin, with a focus on atmosphere, lighting, and environment design.">
         <div class="project-card__media">
           <img src="assets/images/Forest_scenery.jpg" alt="Thumbnail placeholder for 3D Environment Design project" width="640" height="400" loading="lazy">
         </div>
         <div class="project-card__body">
           <p class="project-card__category">3D Environment Design</p>
           <h3 class="project-card__title">3D Environment Project</h3>
-          <p class="project-card__desc">A foggy forest environment featuring a small cabin, with a focus on atmosphere, lighting, and environment design.</p>
+          <p class="project-card__desc">A small cabin in the forest.</p>
           <ul class="project-card__tools"><li>Autodesk Maya</li><li>Adobe Photoshop</li></ul>
           <button class="project-card__btn" type="button">View Details</button>
         </div>
       </article>
 
       <article class="project-card reveal" data-category="animation"
-               data-details="Placeholder: describe the story or idea, the animation style, and your role.">
+               data-details="Description: A 3D animation of a character punching through a wall, causing it to break into multiple pieces. Showcases character animation and destruction effects.">
         <div class="project-card__media">
-          <img src="assets/images/Anime.png" alt="Thumbnail placeholder for 3D Animation project" width="640" height="400" loading="lazy">
+          <video src="assets/videos/Anim.mp4" muted loop autoplay playsinline preload="metadata"></video>
         </div>
         <div class="project-card__body">
           <p class="project-card__category">3D Animation</p>
           <h3 class="project-card__title">3D Animation Project</h3>
-          <p class="project-card__desc">A 3D animated tractor scene showcasing object animation.</p>
+          <p class="project-card__desc">A simple 3D animation.</p>
+          <p class="project-card__desc">Credits: Character rigged model by Christoph Schoch.</p>
           <ul class="project-card__tools"><li>Autodesk Maya</li><li>Adobe Premiere Pro</li></ul>
           <button class="project-card__btn" type="button">View Details</button>
         </div>
       </article>
-
-      <article class="project-card reveal" data-category="video"
-               data-details="Placeholder: describe the client or concept, the message, and your editing work.">
+      <article class="project-card reveal" data-category="animation"
+               data-details="A simple 3D animation.">
         <div class="project-card__media">
-          <img src="assets/images/Promo.png" alt="Thumbnail placeholder for Promotional Video project" width="640" height="400" loading="lazy">
+          <video src="assets/videos/Light.mp4" muted loop autoplay playsinline preload="metadata"></video>
         </div>
         <div class="project-card__body">
-          <p class="project-card__category">Promotional Video</p>
-          <h3 class="project-card__title">Promotional Video Project</h3>
-          <p class="project-card__desc">An animated promotional video for KAPI, featuring its signature products through 3D animation, live footage, and motion graphics.</p>
-          <ul class="project-card__tools"><li>Autodesk Maya</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li></ul>
-          <button class="project-card__btn" type="button">View Details</button>
-        </div>
-      </article>
-
-      <article class="project-card reveal" data-category="motion"
-               data-details="Placeholder: describe the animation style, timing, and effects you created.">
-        <div class="project-card__media">
-          <img src="assets/images/MG.png" alt="Thumbnail placeholder for Motion Graphics project" width="640" height="400" loading="lazy">
-        </div>
-        <div class="project-card__body">
-          <p class="project-card__category">Motion Graphics</p>
-          <h3 class="project-card__title">Motion Graphics Project</h3>
-          <p class="project-card__desc">A 3D space scene featuring a view of Earth from a spacecraft, focusing on lighting, atmosphere, and environmental details.</p>
-          <ul class="project-card__tools"><li>Adobe After Effects</li></ul>
-          <button class="project-card__btn" type="button">View Details</button>
-        </div>
-      </article>
-
-      <article class="project-card reveal" data-category="other"
-               data-details="Placeholder: describe this creative project and what makes it different.">
-        <div class="project-card__media">
-          <img src="assets/images/others.png" alt="Thumbnail placeholder for creative project" width="640" height="400" loading="lazy">
-        </div>
-        <div class="project-card__body">
-          <p class="project-card__category">Other Creative</p>
-          <h3 class="project-card__title">Creative Project</h3>
-          <p class="project-card__desc">A 3D character scene showcasing character lighting, and animation.</p>
+          <p class="project-card__category">3D Animation</p>
+          <h3 class="project-card__title">3D Animation Project</h3>
+          <p class="project-card__desc">A simple 3D animation.</p>
           <ul class="project-card__tools"><li>Autodesk Maya</li><li>Adobe Premiere Pro</li></ul>
           <button class="project-card__btn" type="button">View Details</button>
         </div>
       </article>
-
+  
     </div>
   </div>
 </section>
@@ -286,6 +246,8 @@
 <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
   <button class="modal__close" id="modalClose" type="button" aria-label="Close">&times;</button>
   <img class="modal__img" id="modalImg" src="" alt="">
+  <video class="modal__media" id="modalVideo" controls playsinline preload="none" hidden></video>
+<iframe class="modal__media" id="modalEmbed" title="Project video" allow="fullscreen" allowfullscreen hidden></iframe>
   <div class="modal__body">
     <p class="project-card__category" id="modalCategory"></p>
     <h3 class="modal__title" id="modalTitle"></h3>
@@ -301,9 +263,9 @@
     <div class="contact__intro">
       <p class="section__eyebrow reveal">Contact</p>
       <h2 class="section__title reveal">Let's work together.</h2>
-      <p class="contact__text reveal">I'm currently looking for an On-the-Job Training (OJT) opportunity in 3D art and animation. If you have a project, a role, or just want to say hello, feel free to reach out.</p>
+      <p class="contact__text reveal">I'm currently looking for an On-the-Job Training (OJT) opportunity in 3D art and animation.</p>
       <!-- Replace your-email@example.com with your real email -->
-      <a href="mailto:your-email@example.com" class="btn btn--primary reveal">Send Me an Email</a>
+      <a href="mailto:pormateloj83@gmail.com" class="btn btn--primary reveal">Send Me an Email</a>
     </div>
 
     <ul class="contact__links">

@@ -84,18 +84,48 @@ const modalCategory = document.getElementById("modalCategory");
 const modalTitle    = document.getElementById("modalTitle");
 const modalDesc     = document.getElementById("modalDesc");
 const modalTools    = document.getElementById("modalTools");
+const modalVideo    = document.getElementById("modalVideo");
+const modalEmbed    = document.getElementById("modalEmbed");
 
 function openProject(card) {
-  const img = card.querySelector("img");
-  modalImg.src = img.getAttribute("src");
-  modalImg.alt = img.alt;
+  const img       = card.querySelector(".project-card__media img");     // may not exist
+  const cardVideo = card.querySelector(".project-card__media video");   // may not exist
   modalCategory.textContent = card.querySelector(".project-card__category").textContent;
   modalTitle.textContent    = card.querySelector(".project-card__title").textContent;
   // Use the longer data-details text if present, otherwise the short description
   modalDesc.textContent     = card.dataset.details || card.querySelector(".project-card__desc").textContent;
   modalTools.innerHTML      = card.querySelector(".project-card__tools").innerHTML;
+
+  // Video source: data-video if given, otherwise the card's own <video>. data-embed = YouTube/Vimeo.
+  const videoSrc = card.dataset.video || (cardVideo ? cardVideo.getAttribute("src") : "");
+  const embedSrc = card.dataset.embed;
+
+  // Picture (only used when the card has an image and no video)
+  if (img) { modalImg.src = img.getAttribute("src"); modalImg.alt = img.alt; }
+  modalImg.hidden   = Boolean(videoSrc || embedSrc) || !img;
+  modalVideo.hidden = !videoSrc;
+  modalEmbed.hidden = !embedSrc;
+
+  if (videoSrc) {
+    const poster = img ? img.getAttribute("src") : (cardVideo ? cardVideo.getAttribute("poster") : "");
+    if (poster) modalVideo.poster = poster; else modalVideo.removeAttribute("poster");
+    modalVideo.src = videoSrc;
+  } else {
+    modalVideo.removeAttribute("src");
+  }
+  modalEmbed.src = embedSrc || "";
+
   modal.showModal();
+  if (videoSrc) modalVideo.play().catch(() => {});   // start playing right away
 }
+
+// Stop the video whenever the pop-up closes (button, Esc, or click outside)
+modal.addEventListener("close", () => {
+  modalVideo.pause();
+  modalVideo.removeAttribute("src");
+  modalVideo.load();
+  modalEmbed.src = "";
+});
 
 // Clicking anywhere on a card opens it. This also covers cards you add later.
 document.getElementById("projectsGrid").addEventListener("click", (e) => {
