@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jovan E. Pormatelo | BSIT-Animation Student</title>
+  <meta name="description" content="Portfolio of a BSIT Animation student specializing in 3D modeling, animation, and digital creative work.">
+
+  <!-- Fonts: Space Grotesk (headings) + Inter (body). Remove these 3 lines to work fully offline. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION BAR ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+
+      <!-- Logo: replace "Your Name" with your name -->
+      <a href="#home" class="nav__logo">PORMATELO, <span>JOVAN</span></a>
+
+      <!-- Hamburger button (visible on mobile only) -->
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Links -->
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <!-- Resume: put your PDF at assets/resume.pdf (or change the href) -->
+        <li><a href="assets/resume/RESUME-SAMPLE.pdf" class="btn btn--small" download>Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+      <div class="hero__inner container">
+
+        <div class="hero__text">
+          <p class="hero__eyebrow reveal">3D Artist &middot; BSIT-Animation Student</p>
+          <h1 class="hero__title reveal">
+            Hi, I'm <span class="accent">Jovan</span>.<br>
+            I build worlds in 3D.
+          </h1>
+          <p class="hero__desc reveal">
+            I'm a BSIT Animation student focused on 3D modeling, animation,
+            and digital creative work. Currently looking for an
+            On-the-Job Training (OJT) opportunity.
+          </p>
+          <div class="hero__buttons reveal">
+            <a href="#projects" class="btn btn--primary">View My Projects</a>
+            <a href="#contact" class="btn btn--outline">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Featured artwork: replace the src with your own render (e.g. assets/images/hero-render.jpg) -->
+        <figure class="hero__art reveal">
+          <img src="assets/images/Forest_scenery.jpg"
+               alt="Placeholder for my featured 3D render"
+               width="800" height="800">
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ============ TEMPORARY STUBS ============
+         These keep the navigation links working while we build.
+         We will replace each one in the next steps. -->
+    <!-- ============ ABOUT ME ============ -->
+<section class="section section--alt" id="about">
+  <div class="container about">
+
+    <!-- Profile picture: replace the src with your own photo (e.g. assets/images/profile.jpg) -->
+    <figure class="about__photo reveal">
+      <img src="assets/images/Profile.jpg"
+           alt="Placeholder for my profile picture"
+           width="480" height="600">
+    </figure>
+
+    <div class="about__text">
+      <p class="section__eyebrow reveal">About Me</p>
+      <h2 class="section__title reveal">Turning ideas into visual projects.</h2>
+
+      <p class="reveal">I'm a BSIT Animation student with an interest in 3D modeling, animation, and digital content creation. I enjoy turning ideas into visual projects and exploring different ways to bring concepts to life through 3D art and design.</p>
+      <p class="reveal">I have experience working with various creative software, including Autodesk Maya, Blender, Substance 3D Painter, and DaVinci Resolve. Through my academic projects and personal work, I've developed skills in 3D modeling, texturing, environment creation, animation, and video editing.</p>
+      <p class="reveal">I'm always interested in learning new techniques, improving my skills, and taking on creative challenges. I'm looking forward to gaining industry experience, working with other creative professionals, and growing as a 3D artist.</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="container">
+
+    <p class="section__eyebrow reveal">Skills</p>
+    <h2 class="section__title reveal">What I work with.</h2>
+
+    <!-- Each .skill-card is one category.
+         To add a skill: copy one <li> line. To add a category: copy a whole <article>. -->
+    <div class="skills__grid">
+
+      <article class="skill-card reveal">
+        <h3>3D Modeling &amp; Design</h3>
+        <ul>
+          <li>3D Modeling</li>
+          <li>3D Environment Modeling</li>
+          <li>Hard Surface Modeling</li>
+          <li>3D Asset Creation</li>
+          <li>UV Mapping</li>
+        </ul>
+      </article>
+
+      <article class="skill-card reveal">
+        <h3>Texturing &amp; Materials</h3>
+        <ul>
+          <li>3D Texturing</li>
+          <li>Material Creation</li>
+          <li>Texture Painting</li>
+          <li>Basic Lighting and Rendering</li>
+        </ul>
+      </article>
+
+      <article class="skill-card reveal">
+        <h3>Animation &amp; Visual Effects</h3>
+        <ul>
+          <li>3D Animation</li>
+          <li>Motion Graphics</li>
+          <li>Visual Effects</li>
+          <li>Scene Composition</li>
+        </ul>
+      </article>
+
+      <article class="skill-card reveal">
+        <h3>Video &amp; Post-Production</h3>
+        <ul>
+          <li>Video Editing</li>
+          <li>Video Compositing</li>
+          <li>Transitions and Effects</li>
+          <li>Color Grading</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- Software list: one <li> per program -->
+    <div class="software reveal">
+      <h3>Software Proficiency</h3>
+      <ul class="software__list">
+        <li>Autodesk Maya</li>
+        <li>Blender</li>
+        <li>Adobe Photoshop</li>
+        <li>Adobe After Effects</li>
+        <li>Adobe Premiere Pro</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+    <!-- ============ PROJECTS ============ -->
+<section class="section section--alt" id="projects">
+  <div class="container">
+
+    <p class="section__eyebrow reveal">Projects</p>
+    <h2 class="section__title reveal">Selected work.</h2>
+
+    <!-- Filter buttons: data-filter must match a card's data-category (or "all") -->
+    <div class="filters reveal" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" type="button" data-filter="all">All</button>
+      <button class="filter-btn" type="button" data-filter="modeling">3D Modeling</button>
+      <button class="filter-btn" type="button" data-filter="environment">Environment</button>
+      <button class="filter-btn" type="button" data-filter="animation">Animation</button>
+      <button class="filter-btn" type="button" data-filter="video">Video</button>
+      <button class="filter-btn" type="button" data-filter="motion">Motion Graphics</button>
+      <button class="filter-btn" type="button" data-filter="other">Other</button>
+    </div>
+
+    <!-- ===== PROJECT GRID =====
+         TO ADD A PROJECT: copy one whole <article> and edit:
+           1. data-category  (modeling, environment, animation, video, motion, other)
+           2. the image src  (put your image in assets/projects/)
+           3. title, description, software list
+           4. data-details   (longer text shown in the pop-up; optional)
+         DELETE the <span class="project-card__badge"> line once the project is real. -->
+    <div class="projects__grid" id="projectsGrid">
+
+      <article class="project-card reveal" data-category="modeling"
+               data-details="Placeholder: describe the concept, your process, and what you learned in this project.">
+        <div class="project-card__media">
+          <img src="assets/images/Modeling.png" alt="Thumbnail placeholder for 3D Modeling project" width="640" height="400" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__category">3D Modeling</p>
+          <h3 class="project-card__title">3D Modeling Project</h3>
+          <p class="project-card__desc">A 3D city model featuring different buildings and structures, created using 3D modeling techniques.</p>
+          <ul class="project-card__tools"><li>Autodesk Maya</li></ul>
+          <button class="project-card__btn" type="button">View Details</button>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="environment"
+               data-details="Placeholder: describe the environment, mood, and techniques you used.">
+        <div class="project-card__media">
+          <img src="assets/images/Forest_scenery.jpg" alt="Thumbnail placeholder for 3D Environment Design project" width="640" height="400" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__category">3D Environment Design</p>
+          <h3 class="project-card__title">3D Environment Project</h3>
+          <p class="project-card__desc">A foggy forest environment featuring a small cabin, with a focus on atmosphere, lighting, and environment design.</p>
+          <ul class="project-card__tools"><li>Autodesk Maya</li><li>Adobe Photoshop</li></ul>
+          <button class="project-card__btn" type="button">View Details</button>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="animation"
+               data-details="Placeholder: describe the story or idea, the animation style, and your role.">
+        <div class="project-card__media">
+          <img src="assets/images/Anime.png" alt="Thumbnail placeholder for 3D Animation project" width="640" height="400" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__category">3D Animation</p>
+          <h3 class="project-card__title">3D Animation Project</h3>
+          <p class="project-card__desc">A 3D animated tractor scene showcasing object animation.</p>
+          <ul class="project-card__tools"><li>Autodesk Maya</li><li>Adobe Premiere Pro</li></ul>
+          <button class="project-card__btn" type="button">View Details</button>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="video"
+               data-details="Placeholder: describe the client or concept, the message, and your editing work.">
+        <div class="project-card__media">
+          <img src="assets/images/Promo.png" alt="Thumbnail placeholder for Promotional Video project" width="640" height="400" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__category">Promotional Video</p>
+          <h3 class="project-card__title">Promotional Video Project</h3>
+          <p class="project-card__desc">An animated promotional video for KAPI, featuring its signature products through 3D animation, live footage, and motion graphics.</p>
+          <ul class="project-card__tools"><li>Autodesk Maya</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li></ul>
+          <button class="project-card__btn" type="button">View Details</button>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="motion"
+               data-details="Placeholder: describe the animation style, timing, and effects you created.">
+        <div class="project-card__media">
+          <img src="assets/images/MG.png" alt="Thumbnail placeholder for Motion Graphics project" width="640" height="400" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__category">Motion Graphics</p>
+          <h3 class="project-card__title">Motion Graphics Project</h3>
+          <p class="project-card__desc">A 3D space scene featuring a view of Earth from a spacecraft, focusing on lighting, atmosphere, and environmental details.</p>
+          <ul class="project-card__tools"><li>Adobe After Effects</li></ul>
+          <button class="project-card__btn" type="button">View Details</button>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="other"
+               data-details="Placeholder: describe this creative project and what makes it different.">
+        <div class="project-card__media">
+          <img src="assets/images/others.png" alt="Thumbnail placeholder for creative project" width="640" height="400" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__category">Other Creative</p>
+          <h3 class="project-card__title">Creative Project</h3>
+          <p class="project-card__desc">A 3D character scene showcasing character lighting, and animation.</p>
+          <ul class="project-card__tools"><li>Autodesk Maya</li><li>Adobe Premiere Pro</li></ul>
+          <button class="project-card__btn" type="button">View Details</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Pop-up that shows a project's details (filled in by script.js) -->
+<dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+  <button class="modal__close" id="modalClose" type="button" aria-label="Close">&times;</button>
+  <img class="modal__img" id="modalImg" src="" alt="">
+  <div class="modal__body">
+    <p class="project-card__category" id="modalCategory"></p>
+    <h3 class="modal__title" id="modalTitle"></h3>
+    <p class="modal__desc" id="modalDesc"></p>
+    <ul class="project-card__tools" id="modalTools"></ul>
+  </div>
+</dialog>
+
+  <!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="container contact">
+
+    <div class="contact__intro">
+      <p class="section__eyebrow reveal">Contact</p>
+      <h2 class="section__title reveal">Let's work together.</h2>
+      <p class="contact__text reveal">I'm currently looking for an On-the-Job Training (OJT) opportunity in 3D art and animation. If you have a project, a role, or just want to say hello, feel free to reach out.</p>
+      <!-- Replace your-email@example.com with your real email -->
+      <a href="mailto:your-email@example.com" class="btn btn--primary reveal">Send Me an Email</a>
+    </div>
+
+    <ul class="contact__links">
+
+  <li class="reveal">
+    <a href="mailto:pormateloj83@gmail.com" class="contact-link">
+      <span class="contact-link__label">Gmail</span>
+      <span class="contact-link__value">pormateloj83@gmail.com</span>
+      <span class="contact-link__arrow" aria-hidden="true">&#8599;</span>
+    </a>
+  </li>
+
+  <li class="reveal">
+    <a href="https://www.facebook.com/jovan.pormatelo.14" class="contact-link" target="_blank" rel="noopener noreferrer">
+      <span class="contact-link__label">Facebook</span>
+      <span class="contact-link__value">https://www.facebook.com/jovan.pormatelo.14</span>
+      <span class="contact-link__arrow" aria-hidden="true">&#8599;</span>
+    </a>
+  </li>
+
+  <li class="reveal">
+    <!-- Phone: put your number in BOTH places. In href use digits only with country code, no spaces (e.g. tel:+639123456789) -->
+    <a href="tel:+639676607455" class="contact-link">
+      <span class="contact-link__label">Contact Number</span>
+      <span class="contact-link__value">+63 967 660 7455</span>
+      <span class="contact-link__arrow" aria-hidden="true">&#8599;</span>
+    </a>
+  </li>
+
+  <li class="reveal">
+    <!-- Address is plain text (not a link) -->
+    <div class="contact-link contact-link--static">
+      <span class="contact-link__label">Address</span>
+      <span class="contact-link__value">Purok 2, Bacong, Ligao City, Albay, Philippines</span>
+    </div>
+  </li>
+
+</ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

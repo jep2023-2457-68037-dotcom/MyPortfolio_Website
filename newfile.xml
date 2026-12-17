@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" role="img" aria-label="Placeholder">
+  <rect width="480" height="600" fill="#111111"/>
+  <rect x="24" y="24" width="432" height="552" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="10 8"/>
+  <g fill="none" stroke="#C8873A" stroke-width="3" stroke-linecap="round">
+    <circle cx="240" cy="240" r="55"/>
+    <path d="M130 410 C130 340 350 340 350 410"/>
+  </g>
+  <text x="240" y="480" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF">Profile picture goes here</text>
+  <text x="240" y="512" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#A0A0A0">Replace this file with your photo</text>
+</svg>
